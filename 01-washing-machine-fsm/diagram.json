@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "author": "Santhosh R R",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 140, "left": 0, "attrs": {} },
+    { "type": "wokwi-lcd1602", "id": "lcd1", "top": -70, "left": 0, "attrs": { "pins": "i2c" } },
+    { "type": "wokwi-led", "id": "led_valve", "top": 40, "left": 330, "attrs": { "color": "blue", "label": "VALVE" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": 100, "left": 320, "attrs": { "value": "220" } },
+    { "type": "wokwi-led", "id": "led_wash", "top": 40, "left": 400, "attrs": { "color": "green", "label": "WASH" } },
+    { "type": "wokwi-resistor", "id": "r2", "top": 100, "left": 390, "attrs": { "value": "220" } },
+    { "type": "wokwi-led", "id": "led_spin", "top": 40, "left": 470, "attrs": { "color": "red", "label": "SPIN" } },
+    { "type": "wokwi-resistor", "id": "r3", "top": 100, "left": 460, "attrs": { "value": "220" } },
+    { "type": "wokwi-buzzer", "id": "bz1", "top": -60, "left": 360, "attrs": { "volume": "0.1" } },
+    { "type": "wokwi-slide-switch", "id": "sw_door", "top": 190, "left": 340, "attrs": {} },
+    { "type": "wokwi-pushbutton", "id": "btn_start", "top": 270, "left": 330, "attrs": { "color": "green", "label": "START" } },
+    { "type": "wokwi-pushbutton", "id": "btn_water", "top": 270, "left": 430, "attrs": { "color": "blue", "label": "WATER" } }
+  ],
+  "connections": [
+    [ "lcd1:VCC", "uno:5V", "red", [ "h-20", "v390", "h170" ] ],
+    [ "lcd1:GND", "uno:GND.2", "black", [ "h-30", "v410", "h190" ] ],
+    [ "lcd1:SDA", "uno:A4", "green", [ "h-40", "v430", "h280" ] ],
+    [ "lcd1:SCL", "uno:A5", "blue", [ "h-50", "v445", "h300" ] ],
+    [ "uno:8", "r1:1", "blue", [ "v-20", "h170" ] ],
+    [ "r1:2", "led_valve:A", "blue", [ "h0" ] ],
+    [ "led_valve:C", "uno:GND.1", "black", [ "v-15", "h-240" ] ],
+    [ "uno:9", "r2:1", "green", [ "v-30", "h250" ] ],
+    [ "r2:2", "led_wash:A", "green", [ "h0" ] ],
+    [ "led_wash:C", "uno:GND.1", "black", [ "v-25", "h-310" ] ],
+    [ "uno:10", "r3:1", "red", [ "v-40", "h330" ] ],
+    [ "r3:2", "led_spin:A", "red", [ "h0" ] ],
+    [ "led_spin:C", "uno:GND.1", "black", [ "v-35", "h-380" ] ],
+    [ "uno:11", "bz1:2", "orange", [ "v-90", "h290" ] ],
+    [ "bz1:1", "uno:GND.1", "black", [ "v50", "h-280" ] ],
+    [ "uno:2", "sw_door:2", "yellow", [ "v-10", "h140", "v130" ] ],
+    [ "sw_door:1", "uno:GND.1", "black", [ "v-140", "h-240" ] ],
+    [ "uno:3", "btn_start:1.l", "green", [ "v-5", "h110", "v170" ] ],
+    [ "btn_start:2.r", "uno:GND.2", "black", [ "v70", "h-230" ] ],
+    [ "uno:4", "btn_water:1.l", "cyan", [ "v-15", "h220", "v180" ] ],
+    [ "btn_water:2.r", "uno:GND.2", "black", [ "v85", "h-330" ] ]
+  ],
+  "dependencies": {}
+}
