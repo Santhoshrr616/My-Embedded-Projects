@@ -4,7 +4,7 @@ An embedded firmware prototype simulating a real-world washing machine controlle
 
 ## Live Simulation
 Run and test the circuit directly in your browser:
-- **Wokwi Simulation Link:** [Click here to run on Wokwi](PASTE_YOUR_WOKWI_LINK_HERE)
+- **Wokwi Simulation Link:** [Click here to run on Wokwi](https://wokwi.com/projects/482475678064885761)
 
 ## State Flow (FSM Architecture)
 `IDLE` -> `FILL` -> `WASH (10s)` -> `RINSE (6s)` -> `SPIN (5s)` -> `DONE` -> `IDLE`
@@ -32,7 +32,10 @@ Run and test the circuit directly in your browser:
 | 16x2 LCD (I2C) | `A4` (SDA), `A5` (SCL) | State & Countdown Timer Display |
 
 ## Circuit & Working Screenshots
-*(GitHub Editor-la indha line-ku keela unga 2 Wokwi screenshots-ah drag and drop pannunga)*
+<img width="950" height="876" alt="WashingMachineSimulation" src="https://github.com/user-attachments/assets/8e2adb36-840b-4250-a328-0ed86c7faace" />
+
+<img width="952" height="901" alt="WashineMachineSimulation1" src="https://github.com/user-attachments/assets/a17cd59f-b586-4715-9a70-039159426235" />
+
 
 
 ## Files in This Folder
