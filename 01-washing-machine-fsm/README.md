@@ -34,6 +34,8 @@ Run and test the circuit directly in your browser:
 ## Circuit & Working Screenshots
 <img width="950" height="876" alt="WashingMachineSimulation" src="https://github.com/user-attachments/assets/8e2adb36-840b-4250-a328-0ed86c7faace" />
 
+
+
 <img width="952" height="901" alt="WashineMachineSimulation1" src="https://github.com/user-attachments/assets/a17cd59f-b586-4715-9a70-039159426235" />
 
 
